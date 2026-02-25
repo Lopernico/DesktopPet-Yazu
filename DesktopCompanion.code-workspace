@@ -1,0 +1,27 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "editor.defaultFormatter": "ms-dotnettools.csharp",
+    "editor.formatOnSave": true,
+    "[csharp]": {
+      "editor.defaultFormatter": "ms-dotnettools.csharp",
+      "editor.formatOnSave": true
+    },
+    "omnisharp.useRoslynAnalyzers": true,
+    "omnisharp.analyzeOpenDocumentsOnly": false,
+    "omnisharp.enableEditorConfigSupport": true,
+    "dotnet.server.useOmnisharp": true
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-dotnettools.csharp",
+      "ms-dotnettools.vscode-dotnet-runtime",
+      "jmrog.vscode-nuget-package-manager",
+      "ms-vscode.makefile-tools"
+    ]
+  }
+}
